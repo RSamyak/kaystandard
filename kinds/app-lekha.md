@@ -8,6 +8,8 @@ Start from `kaystandard-template-app-lekha`.  Each app has its own `<app>-templa
 - The remote is an interface.  GitHub and a folder are adapters.  The host is a transport, never the data model.
 - The book is pure.  No DOM, storage, or network.
 - `lekha/` is vendored from the template at a pinned commit.  Not edited in the app.
-- Layout: `<book>/meta.json`; `<book>/log/<device>/<yyyy-mm>.jsonl`.  A device appends only to its own files.
+- Layout: `<book>/log/<device>/<yyyy-mm>.jsonl`, one event to a line.  A device writes only its own files.  A book's name and lock are events too.
+- The frame is the template's: header, tabs, Settings last, theme, and phone and desktop layout.  An app draws only inside its own tabs.
+- Export downloads the log, which Import reads back, and a snapshot of the book's current state as JSON.  The app supplies the snapshot.
 - Secrets travel after `#`.  Never in a file, never sent to the page's host.
 - No build, no framework, no dependencies.
