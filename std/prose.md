@@ -4,7 +4,7 @@ Omit needless words.  Every word earns its place.
 
 ## Writing style
 - Indian English.  When ambiguous, UK spelling over US.
-- International numbering system except when it comes to INR accounting (use Indian numbering system)
+- International numbering.  Indian numbering for INR.
 - Two spaces after full stop.
 - Use Oxford comma.
 - If applicable, follow RFC 2119.

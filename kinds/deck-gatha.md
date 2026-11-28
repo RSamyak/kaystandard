@@ -1,8 +1,8 @@
-# Decks
+# Gatha
 
-Applies to talk slides.  `repos.md` also applies.
+Applies to talk slides.  `std/` also applies.
 
-Start from `kaystandard-template-deck`.
+Start from `kaystandard-template-deck-gatha`.
 
 - Track source, rendered HTML, and frozen PDF.
 - Present the HTML.

@@ -10,6 +10,7 @@ Applies during development.  `repos.md` also applies.
 - Do not widen the change.
 - Omission over invention.
 - Verify the change.
+- In an old repo, move what you touch toward the standard.  Do not refit the rest.
 
 - No needless complexity.  No unnecessary frugality.  Balance.
 
